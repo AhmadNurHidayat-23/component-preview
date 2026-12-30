@@ -1,6 +1,6 @@
 # Component Preview
 
-Pratinjau komponen antarmuka dari katalog React tepercaya dengan properties yang dapat diubah.
+Pratinjau untuk komponen antarmuka dari katalog React tepercaya dengan properties yang dapat diubah.
 
 ## Fitur
 
